@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uma Lisan Distritu Ermera</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #fafafa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header / Hero */
+    header {
+      height: 80vh;
+      background: url('header.jpg') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      color: white;
+      text-align: center;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    header h1, header p {
+      position: relative;
+      z-index: 2;
+    }
+    header h1 {
+      font-size: 3em;
+      text-shadow: 3px 3px 6px rgba(0,0,0,0.7);
+    }
+    header p {
+      font-size: 1.3em;
+      margin-top: 10px;
+    }
+
+    /* Navigation */
+    nav {
+      background: rgba(0,0,0,0.8);
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      transition: color 0.3s, border-bottom 0.3s;
+      padding-bottom: 5px;
+    }
+    nav a:hover {
+      color: #FFD700;
+      border-bottom: 2px solid #FFD700;
+    }
+
+    /* Section */
+    section {
+      padding: 50px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #006400;
+      font-size: 2em;
+    }
+
+    /* Gallery Grid */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0px 6px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0px 10px 18px rgba(0,0,0,0.3);
+    }
+    .card:hover img {
+      transform: scale(1.08);
+    }
+    .card p {
+      padding: 15px;
+      text-align: center;
+      font-weight: bold;
+      background: #f4f4f4;
+    }
+
+    /* Contact */
+    .contact {
+      text-align: center;
+      font-size: 1.1em;
+    }
+    .contact a {
+      color: #d32f2f;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Footer */
+    footer {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <header>
+    <h1>Prosesu Abertura Uma Lisan Distritu Ermera</h1>
+    <p>Identidade & Kultura Timor Leste</p>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#kontaktu">Kontaktu</a>
+  </nav>
+
+  <!-- Sejarah -->
+  <section id="historia">
+    <h2>Historia</h2>
+    <p style="text-align: justify;">
+      Uma Lisan, ne’ebé mos konhesidu hanesan "Uma Lulik", mak simbolu importante iha Timor Leste.
+      Estrutura nee la'ós deit fatin moris, maibé representasaun relasaun sagrado entre ema, beiala no natureza.
+      Iha Distritu Ermera, Uma Lisan sei hamosu iha seremonia tradisional, reuniaun familia no halo ritual kultura.
+    </p>
+  </section>
+
+  <!-- Galeri -->
+  <section id="galeria">
+    <h2>PROSESU</h2>
+    <div class="gallery">
+      <div class="card"><img src="pictures.png/Gambar1 (1).png" alt="Uma Lulik"><p>Membru Do Grupo</p></div>
+      <div class="card"><img src="pictures.png/Gambar1 (2).png" alt="Uma Tradisional"><p>Introdusaun</p></div>
+      <div class="card"><img src="pictures.png/Gambar1 (3).png" alt="Detalhes Arquitetonicos"><p>Konsepsaun no Material Ba uma lisan</p></div>
+      <div class="card"><img src="pictures.png/Gambar1 (4).png" alt="Ceremonia"><p>Fundasaun Ba Estrutura uma lisan</p></div>
+      <div class="card"><img src="pictures.png/Gambar1 (5).png" alt="Paisagem"><p>Diding No Uma Lisan Nia Kakuluk</p></div>
+      <div class="card"><img src="pictures.png/Gambar1 (6).png" alt="Komunidade"><p>Ritual no Simbolizmu Iha Prosesu Abertura</p></div>
+      <div class="card"><img src="pictures.png/Gambar1 (7).png" alt="Timor Leste"><p>Konkluzaun</p></div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontaktu">
+    <h2>Kontaktu</h2>
+    <div class="contact">
+      📧 Email: <a href="mailto:info@umalisan-tl\.com">MizaRosario@gmail.com</a><br>
+      📍 Distritu Ermera, Timor Leste
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 DILI INSTITUTE OF TECHNOLOGY | Projeto Akademiku</p>
+  </footer>
+
+</body>
+</html>
